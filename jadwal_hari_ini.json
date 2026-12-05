@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 02:39:22",
+  "last_updated": "2026-12-05 10:55:45",
   "timezone": "WIB (UTC+7)",
   "total_matches": 547,
   "popular_matches": 50,
@@ -74,14 +74,16 @@
         "sport": "Soccer",
         "competition": "Ligue 1",
         "match_date": "2026-12-05",
-        "match_time": "02:45 WIB",
-        "match_datetime": "2026-12-05T02:45:00+07:00",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "Toulouse",
         "away_team": "PSG",
         "home_logo": "https://static.flashscore.com/res/image/data/AskYUH8k-COxgbCEm.png",
         "away_logo": "https://static.flashscore.com/res/image/data/fJgGn26k-A7UDDuOO.png",
         "is_real": true,
-        "country": "FRANCE"
+        "country": "FRANCE",
+        "score_home": "0",
+        "score_away": "2"
       },
       {
         "sport": "Soccer",
@@ -100,14 +102,16 @@
         "sport": "Soccer",
         "competition": "Bundesliga",
         "match_date": "2026-12-05",
-        "match_time": "LIVE (10')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Bayern Munich",
         "away_team": "Paderborn",
         "home_logo": "https://static.flashscore.com/res/image/data/lWGBVoA6-SvLFaVNH.png",
         "away_logo": "https://static.flashscore.com/res/image/data/6ufhxjSq-Qmnf8wEL.png",
         "is_real": true,
-        "country": "GERMANY"
+        "country": "GERMANY",
+        "score_home": "1",
+        "score_away": "0"
       },
       {
         "sport": "Soccer",
@@ -178,14 +182,16 @@
         "sport": "Soccer",
         "competition": "Serie A",
         "match_date": "2026-12-05",
-        "match_time": "02:45 WIB",
-        "match_datetime": "2026-12-05T02:45:00+07:00",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "Bologna",
         "away_team": "AS Roma",
         "home_logo": "https://static.flashscore.com/res/image/data/6ovaa9T0-McvX4bye.png",
         "away_logo": "https://static.flashscore.com/res/image/data/j31Z1pne-GtNb9h2q.png",
         "is_real": true,
-        "country": "ITALY"
+        "country": "ITALY",
+        "score_home": "1",
+        "score_away": "0"
       },
       {
         "sport": "Soccer",
@@ -204,14 +210,16 @@
         "sport": "Soccer",
         "competition": "Eredivisie",
         "match_date": "2026-12-05",
-        "match_time": "LIVE (39')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Telstar",
         "away_team": "Groningen",
         "home_logo": "https://static.flashscore.com/res/image/data/d46y71iT-xxe4Fem8.png",
         "away_logo": "https://static.flashscore.com/res/image/data/AJOIh8jT-Mm3KkBrA.png",
         "is_real": true,
-        "country": "NETHERLANDS"
+        "country": "NETHERLANDS",
+        "score_home": "1",
+        "score_away": "1"
       },
       {
         "sport": "Soccer",
@@ -230,14 +238,16 @@
         "sport": "Soccer",
         "competition": "CAF Champions League",
         "match_date": "2026-12-05",
-        "match_time": "LIVE (41')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "MC Alger (Alg)",
         "away_team": "Zamalek (Egy)",
         "home_logo": "https://static.flashscore.com/res/image/data/6iZxVq86-jwbJzKoA.png",
         "away_logo": "https://static.flashscore.com/res/image/data/IsehwwiT-EJgyrHTR.png",
         "is_real": true,
-        "country": "AFRICA"
+        "country": "AFRICA",
+        "score_home": "0",
+        "score_away": "1"
       },
       {
         "sport": "Soccer",
@@ -661,14 +671,16 @@
         "sport": "Soccer",
         "competition": "LaLiga",
         "match_date": "2026-12-05",
-        "match_time": "03:00 WIB",
-        "match_datetime": "2026-12-05T03:00:00+07:00",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "Alaves",
         "away_team": "Espanyol",
         "home_logo": "https://static.flashscore.com/res/image/data/4rBxR4R0-EXAuP9cb.png",
         "away_logo": "https://static.flashscore.com/res/image/data/QeCoIpXH-Msjm1Bq4.png",
         "is_real": true,
-        "country": "SPAIN"
+        "country": "SPAIN",
+        "score_home": "2",
+        "score_away": "2"
       },
       {
         "sport": "Soccer",
