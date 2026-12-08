@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-08 07:24:35",
+  "last_updated": "2026-12-08 14:56:54",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 141,
+  "total_matches": 140,
   "popular_matches": 17,
   "data": {
     "highlight": [
@@ -271,28 +271,32 @@
       {
         "sport": "Soccer",
         "competition": "ABFA Premier League ANTIGUA &",
-        "match_date": "2026-12-09",
-        "match_time": "06:00 WIB",
-        "match_datetime": "2026-12-09T06:00:00+07:00",
+        "match_date": "2026-12-08",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "Potters",
         "away_team": "All Saints Utd.",
         "home_logo": "https://static.flashscore.com/res/image/data/M5YYsagT-IebRiuaH.png",
         "away_logo": "https://static.flashscore.com/res/image/data/UmSQh0jT-K8nhTLMa.png",
         "is_real": true,
-        "country": "BARBUDA"
+        "country": "BARBUDA",
+        "score_home": "2",
+        "score_away": "0"
       },
       {
         "sport": "Soccer",
         "competition": "Division di Honor",
-        "match_date": "2026-12-09",
-        "match_time": "07:30 WIB",
-        "match_datetime": "2026-12-09T07:30:00+07:00",
+        "match_date": "2026-12-08",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "La Fama",
         "away_team": "Britannia",
         "home_logo": "https://static.flashscore.com/res/image/data/rJ3Jqs96-WxyWAG3d.png",
         "away_logo": "https://static.flashscore.com/res/image/data/4fTqOv6k-nDZegDu5.png",
         "is_real": true,
-        "country": "ARUBA"
+        "country": "ARUBA",
+        "score_home": "0",
+        "score_away": "2"
       },
       {
         "sport": "Soccer",
@@ -1145,19 +1149,6 @@
         "match_date": "2026-12-08",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Nejmeh SC",
-        "away_team": "Al Sahel",
-        "home_logo": "",
-        "away_logo": "",
-        "is_real": true,
-        "country": "LEBANON"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Premier League",
-        "match_date": "2026-12-08",
-        "match_time": "TBA",
-        "match_datetime": "",
         "home_team": "Safa",
         "away_team": "Al Ghazieh",
         "home_logo": "",
@@ -1827,6 +1818,18 @@
         "away_logo": "",
         "is_real": true,
         "country": "WORLD"
+      },
+      {
+        "sport": "NFL",
+        "competition": "Tournament",
+        "match_date": "2026-12-08",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Washington Commanders",
+        "away_team": "Tennessee Titans Game Highlight",
+        "home_logo": "",
+        "away_logo": "",
+        "is_real": true
       }
     ],
     "demo": [
@@ -1840,18 +1843,6 @@
         "away_team": "Boston Celtics",
         "home_logo": "https://www.thesportsdb.com/images/media/team/badge/qxxjyx1421553225.png",
         "away_logo": "https://www.thesportsdb.com/images/media/team/badge/0j55y41568846543.png",
-        "is_real": false
-      },
-      {
-        "sport": "NFL",
-        "competition": "Demo Data (Off Season)",
-        "match_date": "2026-12-08",
-        "match_time": "06:15 WIB",
-        "match_datetime": "2026-12-08T06:15:00+07:00",
-        "home_team": "Kansas City Chiefs",
-        "away_team": "San Francisco 49ers",
-        "home_logo": "https://www.thesportsdb.com/images/media/team/badge/qxxjyx1421553225.png",
-        "away_logo": "https://www.thesportsdb.com/images/media/team/badge/xwqytr1421553061.png",
         "is_real": false
       }
     ]
