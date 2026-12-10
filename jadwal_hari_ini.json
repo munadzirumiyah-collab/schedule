@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-10 08:22:31",
+  "last_updated": "2026-12-10 17:54:41",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 127,
+  "total_matches": 128,
   "popular_matches": 18,
   "data": {
     "highlight": [
@@ -435,6 +435,19 @@
         "away_logo": "",
         "is_real": true,
         "country": "DENMARK"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Ligue 1 DR",
+        "match_date": "2026-12-10",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Etoile du Congo",
+        "away_team": "AS Vita Club",
+        "home_logo": "",
+        "away_logo": "",
+        "is_real": true,
+        "country": "CONGO"
       },
       {
         "sport": "Soccer",
@@ -1430,6 +1443,19 @@
         "match_date": "2026-12-10",
         "match_time": "TBA",
         "match_datetime": "",
+        "home_team": "Al Nasr Omdurman",
+        "away_team": "Haidob Al Nuhod",
+        "home_logo": "",
+        "away_logo": "",
+        "is_real": true,
+        "country": "SUDAN"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Premier League",
+        "match_date": "2026-12-10",
+        "match_time": "TBA",
+        "match_datetime": "",
         "home_team": "Al Rabita Alsaleem",
         "away_team": "Al Hilal Karima",
         "home_logo": "",
@@ -1445,19 +1471,6 @@
         "match_datetime": "",
         "home_team": "Al Saham Ad Damer",
         "away_team": "Alamal Atbara",
-        "home_logo": "",
-        "away_logo": "",
-        "is_real": true,
-        "country": "SUDAN"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Premier League",
-        "match_date": "2026-12-10",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Al Nasr Omdurman",
-        "away_team": "Haidob Al Nuhod",
         "home_logo": "",
         "away_logo": "",
         "is_real": true,
