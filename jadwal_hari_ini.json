@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 01:44:29",
+  "last_updated": "2026-12-10 08:22:31",
   "timezone": "WIB (UTC+7)",
   "total_matches": 127,
   "popular_matches": 18,
@@ -9,118 +9,136 @@
         "sport": "Soccer",
         "competition": "Champions League - League phase",
         "match_date": "2026-12-10",
-        "match_time": "Half Time",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Betis",
         "away_team": "Como",
         "home_logo": "https://static.flashscore.com/res/image/data/YV7lpDU0-zkU5wiAr.png",
         "away_logo": "https://static.flashscore.com/res/image/data/4pxypIS0-hpmw8K1h.png",
         "is_real": true,
-        "country": "EUROPE"
+        "country": "EUROPE",
+        "score_home": "0",
+        "score_away": "0"
       },
       {
         "sport": "Soccer",
         "competition": "Champions League - League phase",
         "match_date": "2026-12-10",
-        "match_time": "Half Time",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Slovan Bratislava",
         "away_team": "Shakhtar Donetsk",
         "home_logo": "https://static.flashscore.com/res/image/data/481Rm5jC-pEAU6ugI.png",
         "away_logo": "https://static.flashscore.com/res/image/data/fLOld9A6-YmCZKGcR.png",
         "is_real": true,
-        "country": "EUROPE"
+        "country": "EUROPE",
+        "score_home": "0",
+        "score_away": "3"
       },
       {
         "sport": "Soccer",
         "competition": "Champions League - League phase",
         "match_date": "2026-12-10",
-        "match_time": "03:00 WIB",
-        "match_datetime": "2026-12-10T03:00:00+07:00",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "Arsenal",
         "away_team": "Real Madrid",
         "home_logo": "https://static.flashscore.com/res/image/data/0n1ffK6k-vcNAdtF9.png",
         "away_logo": "https://static.flashscore.com/res/image/data/CGPhnpne-ttfpEDUq.png",
         "is_real": true,
-        "country": "EUROPE"
+        "country": "EUROPE",
+        "score_home": "2",
+        "score_away": "4"
       },
       {
         "sport": "Soccer",
         "competition": "Champions League - League phase",
         "match_date": "2026-12-10",
-        "match_time": "03:00 WIB",
-        "match_datetime": "2026-12-10T03:00:00+07:00",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "Dortmund",
         "away_team": "Inter",
         "home_logo": "https://static.flashscore.com/res/image/data/xSfDCO76-WrjrBuU2.png",
         "away_logo": "https://static.flashscore.com/res/image/data/fLNbBiQq-O8c8nWOb.png",
         "is_real": true,
-        "country": "EUROPE"
+        "country": "EUROPE",
+        "score_home": "2",
+        "score_away": "1"
       },
       {
         "sport": "Soccer",
         "competition": "Champions League - League phase",
         "match_date": "2026-12-10",
-        "match_time": "03:00 WIB",
-        "match_datetime": "2026-12-10T03:00:00+07:00",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "LASK",
         "away_team": "Fenerbahce",
         "home_logo": "https://static.flashscore.com/res/image/data/hpJBhRlC-CbaUQRYa.png",
         "away_logo": "https://static.flashscore.com/res/image/data/drRgiLlC-llnQ8REs.png",
         "is_real": true,
-        "country": "EUROPE"
+        "country": "EUROPE",
+        "score_home": "2",
+        "score_away": "2"
       },
       {
         "sport": "Soccer",
         "competition": "Champions League - League phase",
         "match_date": "2026-12-10",
-        "match_time": "03:00 WIB",
-        "match_datetime": "2026-12-10T03:00:00+07:00",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "Lens",
         "away_team": "Bodo/Glimt",
         "home_logo": "https://static.flashscore.com/res/image/data/tAec9KQq-rTEFAmVL.png",
         "away_logo": "https://static.flashscore.com/res/image/data/CCIKVSlC-G4RlYr20.png",
         "is_real": true,
-        "country": "EUROPE"
+        "country": "EUROPE",
+        "score_home": "4",
+        "score_away": "0"
       },
       {
         "sport": "Soccer",
         "competition": "Champions League - League phase",
         "match_date": "2026-12-10",
-        "match_time": "03:00 WIB",
-        "match_datetime": "2026-12-10T03:00:00+07:00",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "Liverpool",
         "away_team": "FC Porto",
         "home_logo": "https://static.flashscore.com/res/image/data/nBClzyne-KCp4zq5F.png",
         "away_logo": "https://static.flashscore.com/res/image/data/A5i3omUH-Kth3Rz1C.png",
         "is_real": true,
-        "country": "EUROPE"
+        "country": "EUROPE",
+        "score_home": "1",
+        "score_away": "2"
       },
       {
         "sport": "Soccer",
         "competition": "Champions League - League phase",
         "match_date": "2026-12-10",
-        "match_time": "03:00 WIB",
-        "match_datetime": "2026-12-10T03:00:00+07:00",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "PSV",
         "away_team": "Atl. Madrid",
         "home_logo": "https://static.flashscore.com/res/image/data/fefX7RQq-j5zA1baQ.png",
         "away_logo": "https://static.flashscore.com/res/image/data/Kv2QSkhT-GhHiNvXF.png",
         "is_real": true,
-        "country": "EUROPE"
+        "country": "EUROPE",
+        "score_home": "1",
+        "score_away": "1"
       },
       {
         "sport": "Soccer",
         "competition": "Champions League - League phase",
         "match_date": "2026-12-10",
-        "match_time": "03:00 WIB",
-        "match_datetime": "2026-12-10T03:00:00+07:00",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "Stuttgart",
         "away_team": "Lille",
         "home_logo": "https://static.flashscore.com/res/image/data/fgQWGn86-f1Z3XxZa.png",
         "away_logo": "https://static.flashscore.com/res/image/data/Q34pXImC-UDticXKP.png",
         "is_real": true,
-        "country": "EUROPE"
+        "country": "EUROPE",
+        "score_home": "0",
+        "score_away": "1"
       },
       {
         "sport": "Soccer",
@@ -165,14 +183,16 @@
         "sport": "Soccer",
         "competition": "Gulf Club Champions League",
         "match_date": "2026-12-10",
-        "match_time": "LIVE (55')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Al Zawraa (Irq)",
         "away_team": "Qatar SC (Qat)",
         "home_logo": "https://static.flashscore.com/res/image/data/UsAjD35k-2g5GC7oP.png",
         "away_logo": "https://static.flashscore.com/res/image/data/2mcK1Ume-SbTH3VU7.png",
         "is_real": true,
-        "country": "ASIA"
+        "country": "ASIA",
+        "score_home": "0",
+        "score_away": "1"
       },
       {
         "sport": "Soccer",
@@ -245,14 +265,16 @@
         "sport": "Soccer",
         "competition": "LaLiga",
         "match_date": "2026-12-10",
-        "match_time": "To finish",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Rayo Vallecano",
         "away_team": "Ath Bilbao",
         "home_logo": "https://static.flashscore.com/res/image/data/QyKcNfhT-EPWyZtpb.png",
         "away_logo": "https://static.flashscore.com/res/image/data/GUtNYAWH-vJb36ZBF.png",
         "is_real": true,
-        "country": "SPAIN"
+        "country": "SPAIN",
+        "score_home": "0",
+        "score_away": "5"
       },
       {
         "sport": "Soccer",
@@ -296,28 +318,32 @@
       {
         "sport": "Soccer",
         "competition": "Premier League",
-        "match_date": "2026-12-11",
-        "match_time": "00:00 WIB",
-        "match_datetime": "2026-12-11T00:00:00+07:00",
+        "match_date": "2026-12-10",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "Tonota",
         "away_team": "Gaborone Utd",
         "home_logo": "https://static.flashscore.com/res/image/data/O6zUSnjC-27MhXjzd.png",
         "away_logo": "https://static.flashscore.com/res/image/data/6iazVgVH-65W6QUCh.png",
         "is_real": true,
-        "country": "BOTSWANA"
+        "country": "BOTSWANA",
+        "score_home": "0",
+        "score_away": "2"
       },
       {
         "sport": "Soccer",
         "competition": "Premier League",
-        "match_date": "2026-12-11",
-        "match_time": "00:00 WIB",
-        "match_datetime": "2026-12-11T00:00:00+07:00",
+        "match_date": "2026-12-10",
+        "match_time": "FT",
+        "match_datetime": "",
         "home_team": "Township Rollers",
         "away_team": "Sua Flamingoes",
         "home_logo": "https://static.flashscore.com/res/image/data/6P9MBNA6-E1OD5nwH.png",
         "away_logo": "https://static.flashscore.com/res/image/data/IiGuzRmC-EyPIF1dG.png",
         "is_real": true,
-        "country": "BOTSWANA"
+        "country": "BOTSWANA",
+        "score_home": "0",
+        "score_away": "7"
       },
       {
         "sport": "Soccer",
@@ -1631,18 +1657,6 @@
         "away_logo": "",
         "is_real": true,
         "country": "WORLD"
-      },
-      {
-        "sport": "NFL",
-        "competition": "Tournament",
-        "match_date": "2026-12-10",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Washington Commanders",
-        "away_team": "Tennessee Titans Game Highlight",
-        "home_logo": "",
-        "away_logo": "",
-        "is_real": true
       }
     ],
     "demo": [
@@ -1656,6 +1670,18 @@
         "away_team": "Boston Celtics",
         "home_logo": "https://www.thesportsdb.com/images/media/team/badge/qxxjyx1421553225.png",
         "away_logo": "https://www.thesportsdb.com/images/media/team/badge/0j55y41568846543.png",
+        "is_real": false
+      },
+      {
+        "sport": "NFL",
+        "competition": "Demo Data (Off Season)",
+        "match_date": "2026-12-10",
+        "match_time": "06:15 WIB",
+        "match_datetime": "2026-12-10T06:15:00+07:00",
+        "home_team": "Kansas City Chiefs",
+        "away_team": "San Francisco 49ers",
+        "home_logo": "https://www.thesportsdb.com/images/media/team/badge/qxxjyx1421553225.png",
+        "away_logo": "https://www.thesportsdb.com/images/media/team/badge/xwqytr1421553061.png",
         "is_real": false
       }
     ]
