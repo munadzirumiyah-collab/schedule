@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-12 11:00:31",
+  "last_updated": "2026-12-12 19:00:43",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 539,
+  "total_matches": 540,
   "popular_matches": 21,
   "data": {
     "highlight": [
@@ -2963,6 +2963,19 @@
         "match_datetime": "",
         "home_team": "Golden Warriors",
         "away_team": "Hakla SC",
+        "home_logo": "",
+        "away_logo": "",
+        "is_real": true,
+        "country": "GHANA"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Division One League",
+        "match_date": "2026-12-12",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Kalibi SC",
+        "away_team": "Wa Power",
         "home_logo": "",
         "away_logo": "",
         "is_real": true,
