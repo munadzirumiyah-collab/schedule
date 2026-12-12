@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-12 04:46:06",
+  "last_updated": "2026-12-12 11:00:31",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 537,
+  "total_matches": 539,
   "popular_matches": 21,
   "data": {
     "highlight": [
@@ -290,14 +290,16 @@
         "sport": "Soccer",
         "competition": "LaLiga",
         "match_date": "2026-12-12",
-        "match_time": "LIVE (86')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Elche",
         "away_team": "Sevilla",
         "home_logo": "https://static.flashscore.com/res/image/data/EVxB82BN-YmCZKGcR.png",
         "away_logo": "https://static.flashscore.com/res/image/data/EcTGi086-tIT0KyhE.png",
         "is_real": true,
-        "country": "SPAIN"
+        "country": "SPAIN",
+        "score_home": "0",
+        "score_away": "0"
       },
       {
         "sport": "Soccer",
@@ -1379,6 +1381,19 @@
         "away_logo": "",
         "is_real": true,
         "country": "DENMARK"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Ligue 1 DR",
+        "match_date": "2026-12-12",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Malole",
+        "away_team": "Butras",
+        "home_logo": "",
+        "away_logo": "",
+        "is_real": true,
+        "country": "CONGO"
       },
       {
         "sport": "Soccer",
@@ -5496,6 +5511,19 @@
         "match_datetime": "",
         "home_team": "Al Ettifaq",
         "away_team": "Al Hazem",
+        "home_logo": "",
+        "away_logo": "",
+        "is_real": true,
+        "country": "ARABIA"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Saudi Professional League SAUDI",
+        "match_date": "2026-12-12",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Al Nassr",
+        "away_team": "Al Shabab",
         "home_logo": "",
         "away_logo": "",
         "is_real": true,
