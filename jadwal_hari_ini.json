@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 03:29:31",
+  "last_updated": "2026-12-13 09:38:12",
   "timezone": "WIB (UTC+7)",
   "total_matches": 402,
   "popular_matches": 35,
@@ -76,53 +76,61 @@
         "sport": "Soccer",
         "competition": "Ligue 1",
         "match_date": "2026-12-13",
-        "match_time": "LIVE (45')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Angers",
         "away_team": "Strasbourg",
         "home_logo": "https://static.flashscore.com/res/image/data/IN9Ib7jT-z9nPuk2r.png",
         "away_logo": "https://static.flashscore.com/res/image/data/2XOhzSQq-lAc5wKNp.png",
         "is_real": true,
-        "country": "FRANCE"
+        "country": "FRANCE",
+        "score_home": "1",
+        "score_away": "0"
       },
       {
         "sport": "Soccer",
         "competition": "Ligue 1",
         "match_date": "2026-12-13",
-        "match_time": "LIVE (45')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Brest",
         "away_team": "Troyes",
         "home_logo": "https://static.flashscore.com/res/image/data/lWu2w4ne-prdkpc50.png",
         "away_logo": "https://static.flashscore.com/res/image/data/nySLfpiC-McvX4bye.png",
         "is_real": true,
-        "country": "FRANCE"
+        "country": "FRANCE",
+        "score_home": "0",
+        "score_away": "1"
       },
       {
         "sport": "Soccer",
         "competition": "Ligue 1",
         "match_date": "2026-12-13",
-        "match_time": "LIVE (45')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Le Havre",
         "away_team": "Le Mans",
         "home_logo": "https://static.flashscore.com/res/image/data/SdQTDNR0-4v5cIBqb.png",
         "away_logo": "https://static.flashscore.com/res/image/data/Gn28qiBN-6eLumV4t.png",
         "is_real": true,
-        "country": "FRANCE"
+        "country": "FRANCE",
+        "score_home": "2",
+        "score_away": "0"
       },
       {
         "sport": "Soccer",
         "competition": "Ligue 1",
         "match_date": "2026-12-13",
-        "match_time": "LIVE (45+1')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Nice",
         "away_team": "Lens",
         "home_logo": "https://static.flashscore.com/res/image/data/bJCGymle-00sqJmg8.png",
         "away_logo": "https://static.flashscore.com/res/image/data/tAec9KQq-rTEFAmVL.png",
         "is_real": true,
-        "country": "FRANCE"
+        "country": "FRANCE",
+        "score_home": "1",
+        "score_away": "2"
       },
       {
         "sport": "Soccer",
@@ -210,14 +218,16 @@
         "sport": "Soccer",
         "competition": "Serie A",
         "match_date": "2026-12-13",
-        "match_time": "LIVE (43')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Como",
         "away_team": "Bologna",
         "home_logo": "https://static.flashscore.com/res/image/data/4pxypIS0-hpmw8K1h.png",
         "away_logo": "https://static.flashscore.com/res/image/data/6ovaa9T0-McvX4bye.png",
         "is_real": true,
-        "country": "ITALY"
+        "country": "ITALY",
+        "score_home": "2",
+        "score_away": "1"
       },
       {
         "sport": "Soccer",
@@ -264,14 +274,16 @@
         "sport": "Soccer",
         "competition": "Eredivisie",
         "match_date": "2026-12-13",
-        "match_time": "LIVE (27')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Zwolle",
         "away_team": "Excelsior",
         "home_logo": "https://static.flashscore.com/res/image/data/jDtO0Y5k-vFbzuVd5.png",
         "away_logo": "https://static.flashscore.com/res/image/data/82r5rXU0-GOuuvzfL.png",
         "is_real": true,
-        "country": "NETHERLANDS"
+        "country": "NETHERLANDS",
+        "score_home": "0",
+        "score_away": "2"
       },
       {
         "sport": "Soccer",
@@ -489,14 +501,16 @@
         "sport": "Soccer",
         "competition": "LaLiga",
         "match_date": "2026-12-13",
-        "match_time": "LIVE (26')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "Betis",
         "away_team": "Racing Santander",
         "home_logo": "https://static.flashscore.com/res/image/data/YV7lpDU0-zkU5wiAr.png",
         "away_logo": "https://static.flashscore.com/res/image/data/UcT1DDUH-MsWrauH8.png",
         "is_real": true,
-        "country": "SPAIN"
+        "country": "SPAIN",
+        "score_home": "1",
+        "score_away": "1"
       },
       {
         "sport": "Soccer",
