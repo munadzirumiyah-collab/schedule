@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 17:00:06",
+  "last_updated": "2026-12-16 22:51:36",
   "timezone": "WIB (UTC+7)",
   "total_matches": 100,
   "popular_matches": 5,
@@ -74,19 +74,6 @@
     "other": [
       {
         "sport": "Soccer",
-        "competition": "Ligue 1",
-        "match_date": "2026-12-16",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "USM Alger",
-        "away_team": "ASO Chlef",
-        "home_logo": "https://static.flashscore.com/res/image/data/Qsg1H1jC-dYgRyyJN.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/ADFSfKWH-zgzLiH7t.png",
-        "is_real": true,
-        "country": "ALGERIA"
-      },
-      {
-        "sport": "Soccer",
         "competition": "ASEAN Club Championship",
         "match_date": "2026-12-16",
         "match_time": "TBA",
@@ -123,6 +110,19 @@
         "away_logo": "https://static.flashscore.com/res/image/data/UojoWS86-EqcBTBE3.png",
         "is_real": true,
         "country": "ASIA"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Ligue 1",
+        "match_date": "2026-12-16",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "USM Alger",
+        "away_team": "ASO Chlef",
+        "home_logo": "https://static.flashscore.com/res/image/data/Qsg1H1jC-dYgRyyJN.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/ADFSfKWH-zgzLiH7t.png",
+        "is_real": true,
+        "country": "ALGERIA"
       },
       {
         "sport": "Soccer",
@@ -365,7 +365,7 @@
         "match_time": "TBA",
         "match_datetime": "",
         "home_team": "Shturmi",
-        "away_team": "Gagra",
+        "away_team": "GagraAdvancing to next round: Gagra",
         "home_logo": "https://static.flashscore.com/res/image/data/K8zhXwBN-z9blgrKp.png",
         "away_logo": "https://static.flashscore.com/res/image/data/ETQDHcRq-zF9VPma8.png",
         "is_real": true,
@@ -910,7 +910,7 @@
         "match_date": "2026-12-16",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Al Jandal",
+        "home_team": "Al Jandal2",
         "away_team": "Al Orubah",
         "home_logo": "https://static.flashscore.com/res/image/data/MawNPhkC-fe8kvGSu.png",
         "away_logo": "https://static.flashscore.com/res/image/data/hl8ZGFle-d8jfLLJ3.png",
@@ -1280,18 +1280,6 @@
         "away_logo": "https://static.flashscore.com/res/image/data/tlGrCVQq-QeGLWDO5.png",
         "is_real": true,
         "country": "ZAMBIA"
-      },
-      {
-        "sport": "NFL",
-        "competition": "Tournament",
-        "match_date": "2026-12-16",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "National Football League Win",
-        "away_team": "Chiefs showed new dimension. St",
-        "home_logo": "",
-        "away_logo": "",
-        "is_real": true
       }
     ],
     "demo": [
@@ -1305,6 +1293,18 @@
         "away_team": "Boston Celtics",
         "home_logo": "https://www.thesportsdb.com/images/media/team/badge/qxxjyx1421553225.png",
         "away_logo": "https://www.thesportsdb.com/images/media/team/badge/0j55y41568846543.png",
+        "is_real": false
+      },
+      {
+        "sport": "NFL",
+        "competition": "Demo Data (Off Season)",
+        "match_date": "2026-12-16",
+        "match_time": "06:15 WIB",
+        "match_datetime": "2026-12-16T06:15:00+07:00",
+        "home_team": "Kansas City Chiefs",
+        "away_team": "San Francisco 49ers",
+        "home_logo": "https://www.thesportsdb.com/images/media/team/badge/qxxjyx1421553225.png",
+        "away_logo": "https://www.thesportsdb.com/images/media/team/badge/xwqytr1421553061.png",
         "is_real": false
       }
     ]
