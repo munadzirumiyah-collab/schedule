@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 07:57:26",
+  "last_updated": "2026-12-16 11:58:34",
   "timezone": "WIB (UTC+7)",
   "total_matches": 99,
   "popular_matches": 5,
@@ -158,14 +158,16 @@
         "sport": "Soccer",
         "competition": "Copa Colombia - Second stage",
         "match_date": "2026-12-16",
-        "match_time": "LIVE (28')",
+        "match_time": "FT",
         "match_datetime": "",
         "home_team": "America De Cali",
         "away_team": "Once Caldas",
         "home_logo": "https://static.flashscore.com/res/image/data/OCsMaKUH-hSZHTo4B.png",
         "away_logo": "https://static.flashscore.com/res/image/data/C0qt1olC-bsEYFgtQ.png",
         "is_real": true,
-        "country": "COLOMBIA"
+        "country": "COLOMBIA",
+        "score_home": "1",
+        "score_away": "0"
       },
       {
         "sport": "Soccer",
@@ -1283,6 +1285,18 @@
         "away_logo": "",
         "is_real": true,
         "country": "ZAMBIA"
+      },
+      {
+        "sport": "NFL",
+        "competition": "Tournament",
+        "match_date": "2026-12-16",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "National Football League Win",
+        "away_team": "Chiefs showed new dimension. St",
+        "home_logo": "",
+        "away_logo": "",
+        "is_real": true
       }
     ],
     "demo": [
@@ -1296,18 +1310,6 @@
         "away_team": "Boston Celtics",
         "home_logo": "https://www.thesportsdb.com/images/media/team/badge/qxxjyx1421553225.png",
         "away_logo": "https://www.thesportsdb.com/images/media/team/badge/0j55y41568846543.png",
-        "is_real": false
-      },
-      {
-        "sport": "NFL",
-        "competition": "Demo Data (Off Season)",
-        "match_date": "2026-12-16",
-        "match_time": "06:15 WIB",
-        "match_datetime": "2026-12-16T06:15:00+07:00",
-        "home_team": "Kansas City Chiefs",
-        "away_team": "San Francisco 49ers",
-        "home_logo": "https://www.thesportsdb.com/images/media/team/badge/qxxjyx1421553225.png",
-        "away_logo": "https://www.thesportsdb.com/images/media/team/badge/xwqytr1421553061.png",
         "is_real": false
       }
     ]
