@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 09:54:48",
+  "last_updated": "2026-12-17 18:30:32",
   "timezone": "WIB (UTC+7)",
   "total_matches": 117,
   "popular_matches": 16,
@@ -1235,10 +1235,10 @@
         "match_date": "2026-12-17",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Al Taqadom",
-        "away_team": "Al Shorta",
-        "home_logo": "https://static.flashscore.com/res/image/data/IyOBfVoe-65hQ42x6.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/OQrzGTlC-QyCsDYqT.png",
+        "home_team": "Dabrosa Halfa",
+        "away_team": "Al Gash Kassala",
+        "home_logo": "https://static.flashscore.com/res/image/data/Uig8xa6k-bmZUNXhs.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/vHq0syXH-W0kipH20.png",
         "is_real": true,
         "country": "SUDAN"
       },
@@ -1248,10 +1248,10 @@
         "match_date": "2026-12-17",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Dabrosa Halfa",
-        "away_team": "Al Gash Kassala",
-        "home_logo": "https://static.flashscore.com/res/image/data/Uig8xa6k-bmZUNXhs.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/vHq0syXH-W0kipH20.png",
+        "home_team": "Al Taqadom",
+        "away_team": "Al Shorta",
+        "home_logo": "https://static.flashscore.com/res/image/data/IyOBfVoe-65hQ42x6.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/OQrzGTlC-QyCsDYqT.png",
         "is_real": true,
         "country": "SUDAN"
       },
@@ -1287,7 +1287,7 @@
         "match_date": "2026-12-17",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Kasem Bundit",
+        "home_team": "Kasem BunditAdvancing to next round: Kasem Bundit",
         "away_team": "Police Tero",
         "home_logo": "https://static.flashscore.com/res/image/data/YcaezlPq-AHLMjQO5.png",
         "away_logo": "https://static.flashscore.com/res/image/data/zLGqSWRq-GpN2pNZt.png",
@@ -1301,7 +1301,7 @@
         "match_time": "TBA",
         "match_datetime": "",
         "home_team": "Yala",
-        "away_team": "Udon United",
+        "away_team": "Udon UnitedAdvancing to next round: Udon United",
         "home_logo": "https://static.flashscore.com/res/image/data/Ma9LOsBN-fo5gVCIu.png",
         "away_logo": "https://static.flashscore.com/res/image/data/r3ogg0Qq-xIY2XJUp.png",
         "is_real": true,
@@ -1501,18 +1501,6 @@
         "away_logo": "https://static.flashscore.com/res/image/data/tlGrCVQq-QeGLWDO5.png",
         "is_real": true,
         "country": "ZAMBIA"
-      },
-      {
-        "sport": "NFL",
-        "competition": "Tournament",
-        "match_date": "2026-12-17",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "National Football League Win",
-        "away_team": "Chiefs showed new dimension. St",
-        "home_logo": "",
-        "away_logo": "",
-        "is_real": true
       }
     ],
     "demo": [
@@ -1526,6 +1514,18 @@
         "away_team": "Boston Celtics",
         "home_logo": "https://www.thesportsdb.com/images/media/team/badge/qxxjyx1421553225.png",
         "away_logo": "https://www.thesportsdb.com/images/media/team/badge/0j55y41568846543.png",
+        "is_real": false
+      },
+      {
+        "sport": "NFL",
+        "competition": "Demo Data (Off Season)",
+        "match_date": "2026-12-17",
+        "match_time": "06:15 WIB",
+        "match_datetime": "2026-12-17T06:15:00+07:00",
+        "home_team": "Kansas City Chiefs",
+        "away_team": "San Francisco 49ers",
+        "home_logo": "https://www.thesportsdb.com/images/media/team/badge/qxxjyx1421553225.png",
+        "away_logo": "https://www.thesportsdb.com/images/media/team/badge/xwqytr1421553061.png",
         "is_real": false
       }
     ]
