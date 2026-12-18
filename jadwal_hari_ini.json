@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-18 17:59:23",
+  "last_updated": "2026-12-18 23:39:54",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 123,
+  "total_matches": 124,
   "popular_matches": 23,
   "data": {
     "highlight": [
@@ -516,19 +516,6 @@
       },
       {
         "sport": "Soccer",
-        "competition": "Premier League",
-        "match_date": "2026-12-18",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Ethiopian Insurance",
-        "away_team": "Welayta Dicha",
-        "home_logo": "https://static.flashscore.com/res/image/data/d4J8Uy96-UqisNSFP.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/nX2GOShT-UqisNSFP.png",
-        "is_real": true,
-        "country": "ETHIOPIA"
-      },
-      {
-        "sport": "Soccer",
         "competition": "Premier League International Cup",
         "match_date": "2026-12-18",
         "match_time": "TBA",
@@ -833,7 +820,7 @@
         "match_time": "TBA",
         "match_datetime": "",
         "home_team": "Hay Al Amir",
-        "away_team": "Al Ramtha",
+        "away_team": "Al RamthaAdvancing to next round: Al Ramtha",
         "home_logo": "https://static.flashscore.com/res/image/data/n3fc29WH-tO2DaSaH.png",
         "away_logo": "https://static.flashscore.com/res/image/data/tM046SU0-riw7cLfq.png",
         "is_real": true,
@@ -1330,6 +1317,32 @@
         "away_team": "Al Mergheni",
         "home_logo": "https://static.flashscore.com/res/image/data/dOx9i9Pq-6DQuAtwM.png",
         "away_logo": "https://static.flashscore.com/res/image/data/IZFq38le-KUXfgE2l.png",
+        "is_real": true,
+        "country": "SUDAN"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Premier League",
+        "match_date": "2026-12-18",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Al Nasr Omdurman",
+        "away_team": "Al Fajr",
+        "home_logo": "https://static.flashscore.com/res/image/data/0h9QLYT0-tn1Laspc.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/2XqluD8k-CAojLfEP.png",
+        "is_real": true,
+        "country": "SUDAN"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Premier League",
+        "match_date": "2026-12-18",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Haidob Al Nuhod",
+        "away_team": "Ahli Khartoum",
+        "home_logo": "https://static.flashscore.com/res/image/data/zcWDBZ5k-lEc8kPe0.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/Mg1c4dWH-2NGHFMyo.png",
         "is_real": true,
         "country": "SUDAN"
       },
