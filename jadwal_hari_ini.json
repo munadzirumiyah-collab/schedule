@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-18 08:50:39",
+  "last_updated": "2026-12-18 17:59:23",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 122,
+  "total_matches": 123,
   "popular_matches": 23,
   "data": {
     "highlight": [
@@ -1306,6 +1306,19 @@
         "away_logo": "https://static.flashscore.com/res/image/data/bqsGGnAN-KpfGZGOT.png",
         "is_real": true,
         "country": "LEONE"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Super League - Championship Group SRI",
+        "match_date": "2026-12-18",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Sea Hawks",
+        "away_team": "Blue Star",
+        "home_logo": "https://static.flashscore.com/res/image/data/6qqBKs8k-tE1SvU1D.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/GKpda4UH-AZfH09yf.png",
+        "is_real": true,
+        "country": "LANKA"
       },
       {
         "sport": "Soccer",
