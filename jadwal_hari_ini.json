@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-19 08:45:59",
+  "last_updated": "2026-12-19 17:31:03",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 457,
+  "total_matches": 459,
   "popular_matches": 29,
   "data": {
     "highlight": [
@@ -2466,6 +2466,19 @@
       },
       {
         "sport": "Soccer",
+        "competition": "IFL",
+        "match_date": "2026-12-19",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Nagaland United",
+        "away_team": "Mohammedan",
+        "home_logo": "https://static.flashscore.com/res/image/data/44lLcTiT-rmJklwY5.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/2wrR5hAN-bRHSiNvq.png",
+        "is_real": true,
+        "country": "INDIA"
+      },
+      {
+        "sport": "Soccer",
         "competition": "IWL Women",
         "match_date": "2026-12-19",
         "match_time": "TBA",
@@ -3511,7 +3524,7 @@
         "match_time": "TBA",
         "match_datetime": "",
         "home_team": "Monterrey W",
-        "away_team": "Club America W",
+        "away_team": "Club America W2",
         "home_logo": "https://static.flashscore.com/res/image/data/tAF8xylC-YFlufF9q.png",
         "away_logo": "https://static.flashscore.com/res/image/data/QXmRl6jT-0z0dy64i.png",
         "is_real": true,
@@ -5460,7 +5473,7 @@
         "match_date": "2026-12-19",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Vancouver Whitecaps",
+        "home_team": "Vancouver WhitecapsWinner: Vancouver Whitecaps",
         "away_team": "New England Revolution",
         "home_logo": "https://static.flashscore.com/res/image/data/KbDi358k-nJrkMuTE.png",
         "away_logo": "https://static.flashscore.com/res/image/data/dUopT5UH-xhRqHy1g.png",
@@ -5828,6 +5841,19 @@
         "away_team": "Mikkeli (Fin)",
         "home_logo": "https://static.flashscore.com/res/image/data/ve86t8gT-fceHlku2.png",
         "away_logo": "https://static.flashscore.com/res/image/data/UJ9G5AUH-Q3zjC5H3.png",
+        "is_real": true,
+        "country": "WORLD"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Club Friendly",
+        "match_date": "2026-12-19",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Dorados de Sinaloa (Mex)",
+        "away_team": "Juarez (Mex)",
+        "home_logo": "https://static.flashscore.com/res/image/data/ATlOABWH-0A0JcCWR.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/WdtRY4iT-OSiYNR3p.png",
         "is_real": true,
         "country": "WORLD"
       },
