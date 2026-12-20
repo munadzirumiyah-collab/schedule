@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-20 08:30:35",
+  "last_updated": "2026-12-20 17:38:42",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 389,
+  "total_matches": 390,
   "popular_matches": 29,
   "data": {
     "highlight": [
@@ -1171,7 +1171,7 @@
         "match_time": "TBA",
         "match_datetime": "",
         "home_team": "FAS",
-        "away_team": "Inter Santa Tecla",
+        "away_team": "Inter Santa TeclaWinner: Inter Santa Tecla",
         "home_logo": "https://static.flashscore.com/res/image/data/8GOI43Qq-06IRvOJ5.png",
         "away_logo": "https://static.flashscore.com/res/image/data/8pVblS86-bTElU5x4.png",
         "is_real": true,
@@ -2184,7 +2184,7 @@
         "match_date": "2026-12-20",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Olimpia",
+        "home_team": "OlimpiaWinner: Olimpia",
         "away_team": "Marathon",
         "home_logo": "https://static.flashscore.com/res/image/data/I1BzAs86-zecpcWsG.png",
         "away_logo": "https://static.flashscore.com/res/image/data/ChoIM5T0-IJKf4CSg.png",
@@ -3290,7 +3290,7 @@
         "match_time": "TBA",
         "match_datetime": "",
         "home_team": "Managua FC",
-        "away_team": "Esteli",
+        "away_team": "EsteliWinner: Esteli",
         "home_logo": "https://static.flashscore.com/res/image/data/hlZuRkA6-6y3mftLP.png",
         "away_logo": "https://static.flashscore.com/res/image/data/rmR9ndWH-8vfD2YGb.png",
         "is_real": true,
@@ -3499,7 +3499,7 @@
         "match_datetime": "",
         "home_team": "AD Fafe",
         "away_team": "Leca",
-        "home_logo": "https://static.flashscore.com/res/image/data/tCcOat7k-d6N2VdNc.png",
+        "home_logo": "https://static.flashscore.com/res/image/data/tCcOat7k-2Z85Hkaa.png",
         "away_logo": "https://static.flashscore.com/res/image/data/8GosNX6k-O0eSGaVC.png",
         "is_real": true,
         "country": "PORTUGAL"
@@ -4400,6 +4400,19 @@
         "away_logo": "https://static.flashscore.com/res/image/data/U96I4dT0-8MQXGirR.png",
         "is_real": true,
         "country": "SPAIN"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Super League - Championship Group SRI",
+        "match_date": "2026-12-20",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "UP Country Lions",
+        "away_team": "Renown",
+        "home_logo": "https://static.flashscore.com/res/image/data/pA0HQkgT-vokA3DvE.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/QLqdYF76-vokA3DvE.png",
+        "is_real": true,
+        "country": "LANKA"
       },
       {
         "sport": "Soccer",
