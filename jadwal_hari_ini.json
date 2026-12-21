@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-21 08:39:05",
+  "last_updated": "2026-12-21 19:44:49",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 105,
+  "total_matches": 104,
   "popular_matches": 4,
   "data": {
     "highlight": [
@@ -508,7 +508,7 @@
         "match_time": "TBA",
         "match_datetime": "",
         "home_team": "Municipal",
-        "away_team": "Xelaju",
+        "away_team": "XelajuWinner: Xelaju",
         "home_logo": "https://static.flashscore.com/res/image/data/tdFtpxhT-vTLj5hDm.png",
         "away_logo": "https://static.flashscore.com/res/image/data/viNYeAWH-COG61ACC.png",
         "is_real": true,
@@ -534,7 +534,7 @@
         "match_time": "TBA",
         "match_datetime": "",
         "home_team": "Bengaluru Utd",
-        "away_team": "Chanmari",
+        "away_team": "Chanmari2",
         "home_logo": "https://static.flashscore.com/res/image/data/URHTeNlC-Od5oORQI.png",
         "away_logo": "https://static.flashscore.com/res/image/data/rchjuHjC-IPeO3UBF.png",
         "is_real": true,
@@ -975,6 +975,19 @@
         "match_date": "2026-12-21",
         "match_time": "TBA",
         "match_datetime": "",
+        "home_team": "Al Jeel",
+        "away_team": "Al Bukiryah",
+        "home_logo": "https://static.flashscore.com/res/image/data/jmTTkhlC-Awozrn8K.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/AXw91GPq-Q3KiA9EL.png",
+        "is_real": true,
+        "country": "ARABIA"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Division 1 SAUDI",
+        "match_date": "2026-12-21",
+        "match_time": "TBA",
+        "match_datetime": "",
         "home_team": "Al Orubah",
         "away_team": "Al Wehda",
         "home_logo": "https://static.flashscore.com/res/image/data/hl8ZGFle-d8jfLLJ3.png",
@@ -992,19 +1005,6 @@
         "away_team": "Al Taee",
         "home_logo": "https://static.flashscore.com/res/image/data/UkCgeOVH-O0yydsS1.png",
         "away_logo": "https://static.flashscore.com/res/image/data/nJSaaX86-GQAvU1Ht.png",
-        "is_real": true,
-        "country": "ARABIA"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Division 1 SAUDI",
-        "match_date": "2026-12-21",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Al Jeel",
-        "away_team": "Al Bukiryah",
-        "home_logo": "https://static.flashscore.com/res/image/data/jmTTkhlC-Awozrn8K.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/AXw91GPq-Q3KiA9EL.png",
         "is_real": true,
         "country": "ARABIA"
       },
@@ -1332,19 +1332,6 @@
         "away_logo": "https://static.flashscore.com/res/image/data/OOgRK5me-4YgEdVnq.png",
         "is_real": true,
         "country": "VIETNAM"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Club Friendly",
-        "match_date": "2026-12-21",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Brasiliense (Bra)",
-        "away_team": "Anapolis (Bra)",
-        "home_logo": "https://static.flashscore.com/res/image/data/617v7KT0-KpO6zKMi.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/jyWyVXme-0EpReWJp.png",
-        "is_real": true,
-        "country": "WORLD"
       }
     ],
     "demo": [
