@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26 09:41:22",
+  "last_updated": "2026-12-26 18:30:08",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 205,
+  "total_matches": 204,
   "popular_matches": 6,
   "data": {
     "highlight": [
@@ -299,36 +299,23 @@
         "match_date": "2026-12-26",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "MK Etancheite",
-        "away_team": "Maniema",
-        "home_logo": "https://static.flashscore.com/res/image/data/pYgSgAle-zasGo2ad.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/j9vbkj7k-OtL5dUUs.png",
-        "is_real": true,
-        "country": "CONGO"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Ligue 1 DR",
-        "match_date": "2026-12-26",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Etoile de Kivu",
-        "away_team": "Ufalya Simba",
-        "home_logo": "https://static.flashscore.com/res/image/data/xj4buNle-ppauNwrO.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/EuRaUvhT-jFe3kiPu.png",
-        "is_real": true,
-        "country": "CONGO"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Ligue 1 DR",
-        "match_date": "2026-12-26",
-        "match_time": "TBA",
-        "match_datetime": "",
         "home_team": "AS Vita Club",
         "away_team": "AC Rangers",
         "home_logo": "https://static.flashscore.com/res/image/data/xQJGSBUH-v5qIl9hD.png",
         "away_logo": "https://static.flashscore.com/res/image/data/EoM1NKhT-A3f9Qb9j.png",
+        "is_real": true,
+        "country": "CONGO"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Ligue 1 DR",
+        "match_date": "2026-12-26",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "MK Etancheite",
+        "away_team": "Maniema",
+        "home_logo": "https://static.flashscore.com/res/image/data/pYgSgAle-zasGo2ad.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/j9vbkj7k-OtL5dUUs.png",
         "is_real": true,
         "country": "CONGO"
       },
@@ -1132,7 +1119,7 @@
         "match_time": "TBA",
         "match_datetime": "",
         "home_team": "Bali United",
-        "away_team": "Persebaya",
+        "away_team": "Persebaya2",
         "home_logo": "https://static.flashscore.com/res/image/data/Me4JWEme-K6ujqDls.png",
         "away_logo": "https://static.flashscore.com/res/image/data/0GTBRoiC-jaJfGoOS.png",
         "is_real": true,
