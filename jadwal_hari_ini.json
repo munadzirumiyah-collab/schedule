@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-27 09:03:30",
+  "last_updated": "2026-12-27 18:39:07",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 126,
+  "total_matches": 128,
   "popular_matches": 13,
   "data": {
     "highlight": [
@@ -507,7 +507,7 @@
         "match_date": "2026-12-27",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Cartagines",
+        "home_team": "CartaginesWinner: Cartagines",
         "away_team": "Alajuelense",
         "home_logo": "https://static.flashscore.com/res/image/data/4Whd97T0-S0r0ZEPB.png",
         "away_logo": "https://static.flashscore.com/res/image/data/IZE4pNjT-4v3Y4ReF.png",
@@ -604,6 +604,19 @@
         "away_logo": "https://static.flashscore.com/res/image/data/lGbejjT0-lShWl1c2.png",
         "is_real": true,
         "country": "ETHIOPIA"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Championnat D1",
+        "match_date": "2026-12-27",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "CF Mounana",
+        "away_team": "Oyem AC",
+        "home_logo": "https://static.flashscore.com/res/image/data/jV6GFkiT-IHZeMWDf.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/Y59AzfSq-dQHGBc0G.png",
+        "is_real": true,
+        "country": "GABON"
       },
       {
         "sport": "Soccer",
@@ -924,7 +937,7 @@
         "match_time": "TBA",
         "match_datetime": "",
         "home_team": "Kashiwa Reysol",
-        "away_team": "Gamba Osaka",
+        "away_team": "Gamba OsakaAdvancing to next round: Gamba Osaka",
         "home_logo": "https://static.flashscore.com/res/image/data/d8zQqMoe-A1NlaOLn.png",
         "away_logo": "https://static.flashscore.com/res/image/data/Q9lHEF5k-WCk3MDxq.png",
         "is_real": true,
@@ -936,7 +949,7 @@
         "match_date": "2026-12-27",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Kashima Antlers",
+        "home_team": "Kashima AntlersAdvancing to next round: Kashima Antlers",
         "away_team": "Yokohama FC",
         "home_logo": "https://static.flashscore.com/res/image/data/2ZWjdFRq-4SARfF5k.png",
         "away_logo": "https://static.flashscore.com/res/image/data/6RgoGqWH-0MUJCQpC.png",
@@ -1358,6 +1371,19 @@
         "away_logo": "https://static.flashscore.com/res/image/data/SfP3zjWH-IciwOSVc.png",
         "is_real": true,
         "country": "LEONE"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Super League - Championship Group SRI",
+        "match_date": "2026-12-27",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Red Star",
+        "away_team": "Renown",
+        "home_logo": "https://static.flashscore.com/res/image/data/OInrtIRq-vX91I46l.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/QLqdYF76-vokA3DvE.png",
+        "is_real": true,
+        "country": "LANKA"
       },
       {
         "sport": "Soccer",
