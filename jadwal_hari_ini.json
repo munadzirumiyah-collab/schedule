@@ -1,23 +1,10 @@
 {
-  "last_updated": "2026-12-28 00:18:00",
+  "last_updated": "2026-12-28 09:28:53",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 88,
-  "popular_matches": 5,
+  "total_matches": 72,
+  "popular_matches": 2,
   "data": {
     "highlight": [
-      {
-        "sport": "Soccer",
-        "competition": "Premier League",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Manchester Utd",
-        "away_team": "Nottingham",
-        "home_logo": "https://static.flashscore.com/res/image/data/GhGV3qjT-h2pPXz3k.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/86ODdyle-ImKwLTtA.png",
-        "is_real": true,
-        "country": "ENGLAND"
-      },
       {
         "sport": "Soccer",
         "competition": "Premier League",
@@ -30,32 +17,6 @@
         "away_logo": "https://static.flashscore.com/res/image/data/0n1ffK6k-vcNAdtF9.png",
         "is_real": true,
         "country": "ENGLAND"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "AFC Champions League - League phase",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Al Nassr (Sau)",
-        "away_team": "Al Wasl (Uae)",
-        "home_logo": "https://static.flashscore.com/res/image/data/ny6quoU0-dr3R7wGl.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/vHhuNn6k-K8vlWhPS.png",
-        "is_real": true,
-        "country": "ASIA"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Serie B",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Cesena",
-        "away_team": "Pisa",
-        "home_logo": "https://static.flashscore.com/res/image/data/4djRU87k-25XOeEt1.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/vPrevkT0-GMOw3SI3.png",
-        "is_real": true,
-        "country": "ITALY"
       },
       {
         "sport": "Soccer",
@@ -79,7 +40,7 @@
         "match_time": "TBA",
         "match_datetime": "",
         "home_team": "Egnatia",
-        "away_team": "Dinamo City",
+        "away_team": "Dinamo CityWinner: Dinamo City",
         "home_logo": "https://static.flashscore.com/res/image/data/CzPXaD96-byNKiB8E.png",
         "away_logo": "https://static.flashscore.com/res/image/data/hAEvEniC-lfaFzCMg.png",
         "is_real": true,
@@ -152,32 +113,6 @@
       },
       {
         "sport": "Soccer",
-        "competition": "Premier League",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Al Khalidiyah",
-        "away_team": "Sitra",
-        "home_logo": "https://static.flashscore.com/res/image/data/juHIWvU0-WvvMLkSK.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/Gx8M1yjC-WtHWM9YK.png",
-        "is_real": true,
-        "country": "BAHRAIN"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Premier League",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Al Muharraq",
-        "away_team": "Al Hidd",
-        "home_logo": "https://static.flashscore.com/res/image/data/EFzRuzU0-ALwI0fJ3.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/hKETde5k-pWyQgjIm.png",
-        "is_real": true,
-        "country": "BAHRAIN"
-      },
-      {
-        "sport": "Soccer",
         "competition": "Jupiler Pro League",
         "match_date": "2026-12-28",
         "match_time": "TBA",
@@ -208,7 +143,7 @@
         "match_date": "2026-12-28",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "IAPE",
+        "home_team": "IAPEWinner: IAPE",
         "away_team": "Olimpia EC",
         "home_logo": "https://static.flashscore.com/res/image/data/ptRPcIBN-dOYZg0z1.png",
         "away_logo": "https://static.flashscore.com/res/image/data/WbWKcxBN-8tkkKrXt.png",
@@ -266,19 +201,6 @@
         "away_logo": "https://static.flashscore.com/res/image/data/hvS006jC-hxg8sxUI.png",
         "is_real": true,
         "country": "ETHIOPIA"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "GFA League",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Gambia Ports",
-        "away_team": "TMT",
-        "home_logo": "https://static.flashscore.com/res/image/data/rVbSmbU0-WS7RUCJt.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/YaGp17U0-WS18gxOP.png",
-        "is_real": true,
-        "country": "GAMBIA"
       },
       {
         "sport": "Soccer",
@@ -429,7 +351,7 @@
         "match_date": "2026-12-28",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Hapoel Tel Aviv",
+        "home_team": "Hapoel Tel AvivAdvancing to next round: Hapoel Tel Aviv",
         "away_team": "Maccabi Tel Aviv",
         "home_logo": "https://static.flashscore.com/res/image/data/QmX88KWH-UeZOJs03.png",
         "away_logo": "https://static.flashscore.com/res/image/data/vifKdrkC-EgfVDm2G.png",
@@ -559,19 +481,6 @@
         "match_date": "2026-12-28",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Real Bamako",
-        "away_team": "Diarra",
-        "home_logo": "https://static.flashscore.com/res/image/data/v7YmtvA6-pbxKr6KI.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/M9I9ctRq-IF2PlxQk.png",
-        "is_real": true,
-        "country": "MALI"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Premiere Division",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
         "home_team": "Djoliba",
         "away_team": "Bakaridjan",
         "home_logo": "https://static.flashscore.com/res/image/data/zs5djGRq-lngRcJD9.png",
@@ -591,19 +500,6 @@
         "away_logo": "https://static.flashscore.com/res/image/data/QJ4g5AAN-vijtIlIH.png",
         "is_real": true,
         "country": "MALI"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Botola Pro",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Amal Tiznit",
-        "away_team": "Raja Casablanca",
-        "home_logo": "https://static.flashscore.com/res/image/data/KMjBLrUH-8ExDw68E.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/IZc8YSlC-fLPkADxb.png",
-        "is_real": true,
-        "country": "MOROCCO"
       },
       {
         "sport": "Soccer",
@@ -776,19 +672,6 @@
       },
       {
         "sport": "Soccer",
-        "competition": "Liga Portugal",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Santa Clara",
-        "away_team": "Estrela",
-        "home_logo": "https://static.flashscore.com/res/image/data/nN0lc3gT-MFVHqOh7.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/MDdmzPjC-OtN6V8lD.png",
-        "is_real": true,
-        "country": "PORTUGAL"
-      },
-      {
-        "sport": "Soccer",
         "competition": "Liga Portugal 2",
         "match_date": "2026-12-28",
         "match_time": "TBA",
@@ -812,32 +695,6 @@
         "away_logo": "https://static.flashscore.com/res/image/data/hESe7VkC-O6EGoZof.png",
         "is_real": true,
         "country": "PORTUGAL"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "QSL Cup",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Al Sailiya",
-        "away_team": "Muaither SC",
-        "home_logo": "https://static.flashscore.com/res/image/data/lliZJZjC-CWzBgOsJ.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/QkjAl5iT-QiQXuzbf.png",
-        "is_real": true,
-        "country": "QATAR"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "QSL Cup",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Qatar SC",
-        "away_team": "Umm-Salal",
-        "home_logo": "https://static.flashscore.com/res/image/data/2mcK1Ume-SbTH3VU7.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/fD8OpKoe-SKQzk2kD.png",
-        "is_real": true,
-        "country": "QATAR"
       },
       {
         "sport": "Soccer",
@@ -877,19 +734,6 @@
         "away_logo": "https://static.flashscore.com/res/image/data/pnBQkRCN-tlAYRYMm.png",
         "is_real": true,
         "country": "QATAR"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Premier League",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Al Merreikh",
-        "away_team": "Kiyovu",
-        "home_logo": "https://static.flashscore.com/res/image/data/rufuiR86-OWko0tht.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/4MJwktne-2cBw5mEH.png",
-        "is_real": true,
-        "country": "RWANDA"
       },
       {
         "sport": "Soccer",
@@ -949,77 +793,12 @@
         "match_date": "2026-12-28",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "AJEL",
-        "away_team": "Pikine",
-        "home_logo": "https://static.flashscore.com/res/image/data/S8t6KAjC-2XcwFCJt.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/d0BRqeWH-pMvGnnvD.png",
-        "is_real": true,
-        "country": "SENEGAL"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Ligue 1",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Mbour",
-        "away_team": "Casa",
-        "home_logo": "https://static.flashscore.com/res/image/data/EBwV92me-lQPuHXzh.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/Ojwa2ZRq-xWywdZMO.png",
-        "is_real": true,
-        "country": "SENEGAL"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Ligue 1",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Ouakam",
-        "away_team": "Linguere",
-        "home_logo": "https://static.flashscore.com/res/image/data/Gh6rDNmC-0GwLABHS.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/ARipPGT0-OCwKo6gJ.png",
-        "is_real": true,
-        "country": "SENEGAL"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Ligue 1",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
         "home_team": "Jaraaf",
         "away_team": "Generation F.",
         "home_logo": "https://static.flashscore.com/res/image/data/tYUAFVR0-OCwKo6gJ.png",
         "away_logo": "https://static.flashscore.com/res/image/data/fFEaooSq-f36noDW2.png",
         "is_real": true,
         "country": "SENEGAL"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Premier League SIERRA",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Diamond Stars",
-        "away_team": "Kamboi Eagles",
-        "home_logo": "https://static.flashscore.com/res/image/data/MNgyYsS0-OOooOxWR.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/tdZhzAUH-pMvGnnvD.png",
-        "is_real": true,
-        "country": "LEONE"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Premier League SIERRA",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "East End Lions",
-        "away_team": "Kallon",
-        "home_logo": "https://static.flashscore.com/res/image/data/Ia85zj6k-xbGepqlg.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/SfP3zjWH-IciwOSVc.png",
-        "is_real": true,
-        "country": "LEONE"
       },
       {
         "sport": "Soccer",
@@ -1124,6 +903,19 @@
         "away_logo": "https://static.flashscore.com/res/image/data/hUJ3wJ76-OGu3TpGo.png",
         "is_real": true,
         "country": "UGANDA"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Friendly International",
+        "match_date": "2026-12-28",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Iraq U20",
+        "away_team": "Iran U20",
+        "home_logo": "https://static.flashscore.com/res/image/data/jqMMbA86-8d3qRz2Q.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/6F5Bzqne-KMidKLjl.png",
+        "is_real": true,
+        "country": "WORLD"
       }
     ],
     "demo": [
