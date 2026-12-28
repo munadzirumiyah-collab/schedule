@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-28 09:28:53",
+  "last_updated": "2026-12-28 20:58:59",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 72,
+  "total_matches": 75,
   "popular_matches": 2,
   "data": {
     "highlight": [
@@ -146,7 +146,7 @@
         "home_team": "IAPEWinner: IAPE",
         "away_team": "Olimpia EC",
         "home_logo": "https://static.flashscore.com/res/image/data/ptRPcIBN-dOYZg0z1.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/WbWKcxBN-8tkkKrXt.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/WbWKcxBN-dzuRyMY7.png",
         "is_real": true,
         "country": "BRAZIL"
       },
@@ -386,6 +386,19 @@
       },
       {
         "sport": "Soccer",
+        "competition": "Ligue 1 IVORY",
+        "match_date": "2026-12-28",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "SO Armee",
+        "away_team": "Zoman",
+        "home_logo": "https://static.flashscore.com/res/image/data/Kls75eRq-K82BWVBJ.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/lMwyblAN-pMrWCxJj.png",
+        "is_real": true,
+        "country": "COAST"
+      },
+      {
+        "sport": "Soccer",
         "competition": "Premier League",
         "match_date": "2026-12-28",
         "match_time": "TBA",
@@ -559,19 +572,6 @@
         "match_date": "2026-12-28",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Katsina Utd",
-        "away_team": "Bendel",
-        "home_logo": "https://static.flashscore.com/res/image/data/plUa1086-jZRvn4Ng.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/r5jj2HU0-0ASSpGr9.png",
-        "is_real": true,
-        "country": "NIGERIA"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "NPFL",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
         "home_team": "Enyimba",
         "away_team": "Kwara",
         "home_logo": "https://static.flashscore.com/res/image/data/E3KjLhA6-OjrXHMiH.png",
@@ -602,6 +602,19 @@
         "away_team": "Rivers United",
         "home_logo": "https://static.flashscore.com/res/image/data/SKP3hlBN-SMiiurvd.png",
         "away_logo": "https://static.flashscore.com/res/image/data/bskYX8UH-b9ILLhyC.png",
+        "is_real": true,
+        "country": "NIGERIA"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "NPFL",
+        "match_date": "2026-12-28",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Katsina Utd",
+        "away_team": "Bendel",
+        "home_logo": "https://static.flashscore.com/res/image/data/plUa1086-jZRvn4Ng.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/r5jj2HU0-0ASSpGr9.png",
         "is_real": true,
         "country": "NIGERIA"
       },
@@ -802,6 +815,19 @@
       },
       {
         "sport": "Soccer",
+        "competition": "Super League - Championship Group SRI",
+        "match_date": "2026-12-28",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Colombo",
+        "away_team": "Sea Hawks",
+        "home_logo": "https://static.flashscore.com/res/image/data/rJw3S6iT-xY6fomP1.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/6qqBKs8k-tE1SvU1D.png",
+        "is_real": true,
+        "country": "LANKA"
+      },
+      {
+        "sport": "Soccer",
         "competition": "Premier League",
         "match_date": "2026-12-28",
         "match_time": "TBA",
@@ -810,19 +836,6 @@
         "away_team": "Al Gash Kassala",
         "home_logo": "https://static.flashscore.com/res/image/data/IZFq38le-KUXfgE2l.png",
         "away_logo": "https://static.flashscore.com/res/image/data/vHq0syXH-W0kipH20.png",
-        "is_real": true,
-        "country": "SUDAN"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Premier League",
-        "match_date": "2026-12-28",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Al Taqadom",
-        "away_team": "Al Merreikh Port Sudan",
-        "home_logo": "https://static.flashscore.com/res/image/data/IyOBfVoe-65hQ42x6.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/MX4hmpme-23CJrziF.png",
         "is_real": true,
         "country": "SUDAN"
       },
@@ -841,11 +854,24 @@
       },
       {
         "sport": "Soccer",
+        "competition": "Premier League",
+        "match_date": "2026-12-28",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Al Taqadom",
+        "away_team": "Al Merreikh Port Sudan",
+        "home_logo": "https://static.flashscore.com/res/image/data/IyOBfVoe-65hQ42x6.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/MX4hmpme-23CJrziF.png",
+        "is_real": true,
+        "country": "SUDAN"
+      },
+      {
+        "sport": "Soccer",
         "competition": "Thai FA Cup",
         "match_date": "2026-12-28",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Warin Chamrap",
+        "home_team": "Warin ChamrapAdvancing to next round: Warin Chamrap",
         "away_team": "Romklao United",
         "home_logo": "https://static.flashscore.com/res/image/data/lCjjFYme-phPbuist.png",
         "away_logo": "https://static.flashscore.com/res/image/data/Qehg3sVH-pxaSCq3r.png",
@@ -914,6 +940,19 @@
         "away_team": "Iran U20",
         "home_logo": "https://static.flashscore.com/res/image/data/jqMMbA86-8d3qRz2Q.png",
         "away_logo": "https://static.flashscore.com/res/image/data/6F5Bzqne-KMidKLjl.png",
+        "is_real": true,
+        "country": "WORLD"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "Club Friendly",
+        "match_date": "2026-12-28",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Necaxa (Mex)",
+        "away_team": "Atl. Morelia (Mex)",
+        "home_logo": "https://static.flashscore.com/res/image/data/ARWa7nVH-8rY7at7H.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/MaTMD3jT-vupRtYdp.png",
         "is_real": true,
         "country": "WORLD"
       }
