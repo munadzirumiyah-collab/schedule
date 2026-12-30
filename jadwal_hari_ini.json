@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30 01:39:35",
+  "last_updated": "2026-12-30 10:06:59",
   "timezone": "WIB (UTC+7)",
   "total_matches": 105,
   "popular_matches": 3,
@@ -442,7 +442,7 @@
         "match_date": "2026-12-30",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Stockport County",
+        "home_team": "Stockport County2",
         "away_team": "Huddersfield",
         "home_logo": "https://static.flashscore.com/res/image/data/2cPdIOlC-jV9EvOUh.png",
         "away_logo": "https://static.flashscore.com/res/image/data/xtcM8m6k-IVMEty7q.png",
@@ -643,6 +643,19 @@
         "away_logo": "https://static.flashscore.com/res/image/data/EaWjWMle-2iK9htx0.png",
         "is_real": true,
         "country": "ENGLAND"
+      },
+      {
+        "sport": "Soccer",
+        "competition": "GFA League",
+        "match_date": "2026-12-30",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Falcons",
+        "away_team": "Real Banjul",
+        "home_logo": "https://static.flashscore.com/res/image/data/bgEgVdT0-zR5jQfj5.png",
+        "away_logo": "https://static.flashscore.com/res/image/data/nFLnG2oe-UJLaZhBP.png",
+        "is_real": true,
+        "country": "GAMBIA"
       },
       {
         "sport": "Soccer",
@@ -1239,19 +1252,6 @@
         "away_team": "Rayo Cantabria (Esp)",
         "home_logo": "https://static.flashscore.com/res/image/data/OExIzjWH-nDZus3em.png",
         "away_logo": "https://static.flashscore.com/res/image/data/v3LSS7ne-nNpKQR4G.png",
-        "is_real": true,
-        "country": "WORLD"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Club Friendly",
-        "match_date": "2026-12-30",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "Tigres UANL (Mex)",
-        "away_team": "Jaiba Brava (Mex)",
-        "home_logo": "https://static.flashscore.com/res/image/data/OUbkbhQq-IJnFXA9L.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/ltGrpwkC-YkPc1kEl.png",
         "is_real": true,
         "country": "WORLD"
       },
