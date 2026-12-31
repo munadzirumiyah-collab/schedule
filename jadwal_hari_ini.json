@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-31 10:13:22",
+  "last_updated": "2026-12-31 19:55:38",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 87,
+  "total_matches": 85,
   "popular_matches": 7,
   "data": {
     "highlight": [
@@ -741,36 +741,10 @@
         "match_date": "2026-12-31",
         "match_time": "TBA",
         "match_datetime": "",
-        "home_team": "Coastal Union",
-        "away_team": "Mbeya City",
-        "home_logo": "https://static.flashscore.com/res/image/data/dO3IgPU0-dzip2CL9.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/fViaKq86-zRkl1WzG.png",
-        "is_real": true,
-        "country": "TANZANIA"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Ligi Kuu Bara",
-        "match_date": "2026-12-31",
-        "match_time": "TBA",
-        "match_datetime": "",
         "home_team": "Polisi Tanzania",
         "away_team": "Simba",
         "home_logo": "https://static.flashscore.com/res/image/data/2BiWqWjT-OYAKBJym.png",
         "away_logo": "https://static.flashscore.com/res/image/data/bqLBByT0-6auKd00m.png",
-        "is_real": true,
-        "country": "TANZANIA"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Ligi Kuu Bara",
-        "match_date": "2026-12-31",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "JKT Tanzania",
-        "away_team": "Mashujaa",
-        "home_logo": "https://static.flashscore.com/res/image/data/IqbVMJPq-fP9GHZ7S.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/Y3IT3BAN-b3Pt3BpO.png",
         "is_real": true,
         "country": "TANZANIA"
       },
@@ -1111,21 +1085,21 @@
         "away_logo": "https://static.flashscore.com/res/image/data/ARWa7nVH-8rY7at7H.png",
         "is_real": true,
         "country": "WORLD"
+      },
+      {
+        "sport": "Basketball",
+        "competition": "Tournament",
+        "match_date": "2026-12-31",
+        "match_time": "TBA",
+        "match_datetime": "",
+        "home_team": "Golden State Warriors",
+        "away_team": "Houston Rockets",
+        "home_logo": "",
+        "away_logo": "",
+        "is_real": true
       }
     ],
     "demo": [
-      {
-        "sport": "Basketball",
-        "competition": "Demo Data (Off Season)",
-        "match_date": "2026-12-31",
-        "match_time": "08:30 WIB",
-        "match_datetime": "2026-12-31T08:30:00+07:00",
-        "home_team": "Golden State Warriors",
-        "away_team": "Boston Celtics",
-        "home_logo": "https://www.thesportsdb.com/images/media/team/badge/qxxjyx1421553225.png",
-        "away_logo": "https://www.thesportsdb.com/images/media/team/badge/0j55y41568846543.png",
-        "is_real": false
-      },
       {
         "sport": "NFL",
         "competition": "Demo Data (Off Season)",
