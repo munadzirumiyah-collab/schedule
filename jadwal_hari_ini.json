@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-02 01:46:46",
+  "last_updated": "2027-01-02 09:58:59",
   "timezone": "WIB (UTC+7)",
-  "total_matches": 194,
+  "total_matches": 193,
   "popular_matches": 11,
   "data": {
     "highlight": [
@@ -199,19 +199,6 @@
         "away_team": "Oran",
         "home_logo": "https://static.flashscore.com/res/image/data/GEMJ49CN-2wF033pH.png",
         "away_logo": "https://static.flashscore.com/res/image/data/4O8X4ejC-WEM4tWjn.png",
-        "is_real": true,
-        "country": "ALGERIA"
-      },
-      {
-        "sport": "Soccer",
-        "competition": "Super Cup",
-        "match_date": "2027-01-02",
-        "match_time": "TBA",
-        "match_datetime": "",
-        "home_team": "MC Alger",
-        "away_team": "USM Alger",
-        "home_logo": "https://static.flashscore.com/res/image/data/6iZxVq86-jwbJzKoA.png",
-        "away_logo": "https://static.flashscore.com/res/image/data/Qsg1H1jC-dYgRyyJN.png",
         "is_real": true,
         "country": "ALGERIA"
       },
